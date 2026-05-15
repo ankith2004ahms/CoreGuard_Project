@@ -1,0 +1,16 @@
+{
+  "name": "coreguard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CoreGuard Risk Review Console — Full Stack Monorepo",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run seed",
+    "seed:reset": "cd backend && npm run seed:reset",
+    "test:backend": "cd backend && npm test",
+    "test:frontend": "cd frontend && npm test",
+    "test:all": "cd backend && npm test && cd ../frontend && npm test"
+  }
+}
